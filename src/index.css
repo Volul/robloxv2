@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+html, body, #root { height: 100%; margin: 0; background: #080b17; }
+body { overflow: hidden; }
+* { scrollbar-width: thin; scrollbar-color: #2a3358 transparent; }
+.bg-white\/8 { background-color: rgb(255 255 255 / 0.08); }
+.border-white\/8 { border-color: rgb(255 255 255 / 0.08); }
